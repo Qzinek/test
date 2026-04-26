@@ -1,0 +1,16 @@
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\bin\Debug\net8.0\SchoolRegister.DAL.deps.json
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\bin\Debug\net8.0\SchoolRegister.DAL.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\bin\Debug\net8.0\SchoolRegister.DAL.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\bin\Debug\net8.0\SchoolRegister.Model.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\bin\Debug\net8.0\SchoolRegister.Model.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.csproj.AssemblyReference.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.AssemblyInfoInputs.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.AssemblyInfo.cs
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.csproj.CoreCompileInputs.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.sourcelink.json
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRe.0EB9A3CA.Up2Date
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\refint\SchoolRegister.DAL.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\SchoolRegister.DAL.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.DAL\obj\Debug\net8.0\ref\SchoolRegister.DAL.dll

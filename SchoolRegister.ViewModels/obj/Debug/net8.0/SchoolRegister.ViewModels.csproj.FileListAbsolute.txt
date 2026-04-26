@@ -1,0 +1,16 @@
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\bin\Debug\net8.0\SchoolRegister.ViewModels.deps.json
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\bin\Debug\net8.0\SchoolRegister.ViewModels.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\bin\Debug\net8.0\SchoolRegister.ViewModels.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\bin\Debug\net8.0\SchoolRegister.Model.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\bin\Debug\net8.0\SchoolRegister.Model.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.csproj.AssemblyReference.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.AssemblyInfoInputs.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.AssemblyInfo.cs
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.csproj.CoreCompileInputs.cache
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.sourcelink.json
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRe.74268CC5.Up2Date
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\refint\SchoolRegister.ViewModels.dll
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\SchoolRegister.ViewModels.pdb
+D:\Users\Student\Documents\KrasonW\test\SchoolRegister.ViewModels\obj\Debug\net8.0\ref\SchoolRegister.ViewModels.dll
